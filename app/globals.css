@@ -1,26 +1,75 @@
 @import "tailwindcss";
+@plugin "tailwindcss-animate";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0a0a0a;
+  --foreground: #ededed;
+
+  /* Define colors as standard CSS variables */
+  --luxury-black: #0a0a0a;
+  --luxury-dark: #1a1a1a;
+  --gold-300: #faeab1;
+  --gold-400: #eec170;
+  --gold-500: #d4af37;
+  --gold-600: #b08d26;
+  --gold-900: #5a460c;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Explicit global reset */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--luxury-black) !important;
+  color: #ffffff !important;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Manual Utility Classes (Bypassing Tailwind Build Issues) */
+.bg-luxury-black {
+  background-color: var(--luxury-black) !important;
+}
+.bg-luxury-dark {
+  background-color: var(--luxury-dark) !important;
+}
+
+.text-gold-300 {
+  color: var(--gold-300) !important;
+}
+.text-gold-400 {
+  color: var(--gold-400) !important;
+}
+.text-gold-500 {
+  color: var(--gold-500) !important;
+}
+.text-gold-600 {
+  color: var(--gold-600) !important;
+}
+.text-gold-900 {
+  color: var(--gold-900) !important;
+}
+
+.border-gold-300 {
+  border-color: var(--gold-300) !important;
+}
+.border-gold-500 {
+  border-color: var(--gold-500) !important;
+}
+.border-gold-900 {
+  border-color: var(--gold-900) !important;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #faeab1 0%, #d4af37 50%, #b08d26 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #faeab1 0%, #d4af37 50%, #b08d26 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }

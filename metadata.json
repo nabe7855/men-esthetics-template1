@@ -1,0 +1,7 @@
+{
+  "name": "Luxury Men's Esthetic Template",
+  "description": "A high-end, luxury-focused website template for Men's Esthetic salons in Tokyo, featuring therapist profiles, scheduling, and reservation flows.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
